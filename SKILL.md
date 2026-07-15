@@ -3,6 +3,8 @@ name: cqi-special-process
 version: 2.0.0
 description: 特殊过程 CQI 评估辅助——按 AIAG CQI-9 热处理 / CQI-11 电镀 / CQI-12 涂装 / CQI-15 焊接标准，引导用户逐项提供真实过程信息，生成评估方案→检查表→评分→差距分析→整改计划→再评估的六步闭环文档。适用于过程工程师、质量工程师、审核员，符合 IATF16949 8.5.1.2 特殊过程确认要求。输出 txt+md。
 tags: [质量, 特殊过程, CQI, 热处理, 电镀, 涂装, 焊接, IATF16949, 审核]
+slug: cqi-special-process
+displayName: 特殊过程CQI评估辅助
 ---
 
 # 特殊过程 CQI 评估辅助
